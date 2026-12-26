@@ -117,9 +117,10 @@ body:not(.dark-theme) .font-size-btn.active {
 /* 모바일 최적화 */
 @media screen and (max-width: 768px) {
   .accessibility-panel {
-    right: 15px;
-    top: auto;
-    bottom: 120px;
+    position: static;
+    flex-direction: row;
+    justify-content: center;
+    padding: 1rem 0 0;
     transform: none;
   }
   
@@ -130,15 +131,17 @@ body:not(.dark-theme) .font-size-btn.active {
     height: 36px;
   }
   
+  .font-size-controls {
+    flex-direction: row;
+  }
+
   .accessibility-group {
     padding: 6px;
   }
 }
 
 @media screen and (max-width: 480px) {
-  .accessibility-panel {
-    right: 18px;
-  }
+
   
   .font-size-btn, 
   .language-toggle, 

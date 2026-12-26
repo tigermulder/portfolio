@@ -14,7 +14,7 @@ const TopButton = () => {
   }
 
   return (
-    <button className="topbutton" onClick={topScroll}>
+    <button aria-label="맨 위로" className="topbutton" onClick={topScroll}>
       <i className="uil uil-arrow-up topbutton_icon"></i>
     </button>
   );

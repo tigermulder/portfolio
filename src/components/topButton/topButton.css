@@ -30,14 +30,20 @@
 
 /* For medium devices */
 @media screen and (max-width: 768px) {
-  .show-topbutton {
-    bottom: 4rem;
-  }
-}
-
-/* For small devices */
-@media screen and (max-width: 350px) {
   .topbutton {
-    right: 1rem;
+    left: 0;
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+    right: auto;
+    z-index: calc(var(--z-fixed) + 1);
+  }
+
+  .show-topbutton {
+    bottom: 0.25rem;
+  }
+
+  .header:has(.show-menu) ~ .main .topbutton {
+    visibility: hidden;
   }
 }

@@ -24,6 +24,7 @@ function App() {
           <NavigationProvider>
             <Header/>
             <main className='main'>
+              <AccessibilityPanel />
               <Home/>
               <About/>
               <Archive/>
@@ -33,7 +34,6 @@ function App() {
               <Contact/>
               <Footer/>
               <TopButton />
-              <AccessibilityPanel />
             </main>
           </NavigationProvider>
         </AccessibilityProvider>
